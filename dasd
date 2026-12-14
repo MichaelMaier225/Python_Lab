@@ -1,0 +1,107 @@
+ Georgia Tech Projects/CSYE 6262 Project/.Rhistory  |     0
+ Georgia Tech Projects/CSYE 6262 Project/.gitignore |     9 [31m-[m
+ Georgia Tech Projects/CSYE 6262 Project/README.md  |    35 [31m-[m
+ .../lr_rf_shared_gold_20261104/README.md           |    18 [31m-[m
+ .../logistic_regression_v1.json                    |    37 [31m-[m
+ .../random_forest_v1.json                          |    37 [31m-[m
+ .../docs/evaluation/svm_sizes_20261104/README.md   |    12 [31m-[m
+ .../evaluation/svm_sizes_20261104/comparison.csv   |     6 [31m-[m
+ .../svm_sizes_20261104/known_false_matches.json    |    69 [31m-[m
+ .../quarantined_gold_overlap.csv                   |     3 [31m-[m
+ .../evaluation/svm_sizes_20261104/results.json     |   268 [31m-[m
+ .../evaluation/svm_sizes_20261104/split_audit.json |    41 [31m-[m
+ .../svm_sizes_20261104/validation_pairs.csv        | 66770 [31m-------------------[m
+ .../docs/evaluation/svm_v4_20261104/README.md      |    13 [31m-[m
+ .../docs/evaluation/svm_v4_20261104/results.json   |   452 [31m-[m
+ .../evaluation/svm_v4_20261104/split_audit.json    |    41 [31m-[m
+ .../docs/evaluation/svm_v5/README.md               |    19 [31m-[m
+ .../CSYE 6262 Project/docs/proposal/GanttChart.png |   Bin [31m100118[m -> [32m0[m bytes
+ .../docs/proposal/Project Requirements.docx        |   Bin [31m138845[m -> [32m0[m bytes
+ .../docs/proposal/Table of Activities.png          |   Bin [31m100581[m -> [32m0[m bytes
+ .../docs/proposal/team055slides.pdf                |   Bin [31m235388[m -> [32m0[m bytes
+ .../CSYE 6262 Project/docs/training.md             |    58 [31m-[m
+ .../CSYE 6262 Project/docs/website.md              |    81 [31m-[m
+ .../CSYE 6262 Project/models/RF/README.md          |    15 [31m-[m
+ .../models/RF/STOPWORDS_README.txt                 |    32 [31m-[m
+ .../CSYE 6262 Project/models/RF/__init__.py        |     1 [31m-[m
+ .../CSYE 6262 Project/models/RF/features.py        |   205 [31m-[m
+ .../models/RF/random_forest.ipynb                  |   709 [31m-[m
+ .../CSYE 6262 Project/models/RF/runtime.py         |    25 [31m-[m
+ .../models/RF/stopwords_english.txt                |   198 [31m-[m
+ .../CSYE 6262 Project/models/__init__.py           |     1 [31m-[m
+ .../models/logistic_regression/README.md           |    17 [31m-[m
+ .../models/logistic_regression/__init__.py         |     1 [31m-[m
+ .../models/logistic_regression/features.py         |    91 [31m-[m
+ .../models/logistic_regression/train.py            |   412 [31m-[m
+ .../CSYE 6262 Project/models/sklearn_worker.py     |    84 [31m-[m
+ .../CSYE 6262 Project/models/svm/__init__.py       |     1 [31m-[m
+ .../models/svm/shared/__init__.py                  |     1 [31m-[m
+ .../models/svm/shared/features.py                  |    93 [31m-[m
+ .../CSYE 6262 Project/models/svm/shared/scoring.py |    27 [31m-[m
+ .../models/svm/svm_v4/__init__.py                  |     1 [31m-[m
+ .../models/svm/svm_v4/features.py                  |    79 [31m-[m
+ .../CSYE 6262 Project/models/svm/svm_v4/train.py   |   154 [31m-[m
+ .../models/svm/svm_v4/train_sizes.py               |   268 [31m-[m
+ .../models/svm/svm_v5/__init__.py                  |     1 [31m-[m
+ .../models/svm/svm_v5/features.py                  |    39 [31m-[m
+ .../CSYE 6262 Project/models/svm/svm_v5/train.py   |   146 [31m-[m
+ .../CSYE 6262 Project/prepare_assets.py            |     9 [31m-[m
+ .../CSYE 6262 Project/requirements-dev.txt         |     2 [31m-[m
+ .../CSYE 6262 Project/requirements-rf.txt          |     5 [31m-[m
+ .../CSYE 6262 Project/requirements.txt             |     7 [31m-[m
+ .../CSYE 6262 Project/scripts/__init__.py          |     1 [31m-[m
+ .../CSYE 6262 Project/scripts/build_database.py    |   315 [31m-[m
+ .../CSYE 6262 Project/scripts/evaluate_model.py    |   154 [31m-[m
+ .../CSYE 6262 Project/scripts/prepare_assets.py    |    65 [31m-[m
+ .../CSYE 6262 Project/scripts/setup_rf_runtime.py  |    19 [31m-[m
+ .../CSYE 6262 Project/tests/backend/__init__.py    |     0
+ .../CSYE 6262 Project/tests/backend/test_assets.py |    60 [31m-[m
+ .../tests/backend/test_database_connections.py     |    88 [31m-[m
+ .../tests/backend/test_productmatch.py             |   257 [31m-[m
+ .../tests/browser/browser_model_switch.py          |    79 [31m-[m
+ .../tests/browser/browser_smoke.py                 |   118 [31m-[m
+ .../CSYE 6262 Project/tests/evaluation/__init__.py |     0
+ .../tests/evaluation/test_evaluate_model.py        |    97 [31m-[m
+ .../tests/evaluation/test_evaluation_visibility.py |    31 [31m-[m
+ .../tests/fixtures/svm_features.json               |   138 [31m-[m
+ .../tests/model_checks/__init__.py                 |     0
+ .../tests/model_checks/lr/__init__.py              |     0
+ .../model_checks/lr/test_logistic_artifact.py      |    28 [31m-[m
+ .../model_checks/lr/test_logistic_features.py      |    88 [31m-[m
+ .../tests/model_checks/rf/__init__.py              |     0
+ .../tests/model_checks/rf/test_random_forest.py    |   127 [31m-[m
+ .../tests/model_checks/svm/__init__.py             |     0
+ .../model_checks/svm/test_combined_artifact.py     |    44 [31m-[m
+ .../model_checks/svm/test_original_artifact.py     |    31 [31m-[m
+ .../tests/model_checks/svm/test_svm_sizes.py       |   133 [31m-[m
+ .../tests/model_checks/svm/test_svm_v4.py          |    54 [31m-[m
+ .../tests/model_checks/svm/test_svm_v5.py          |    45 [31m-[m
+ .../trained_models/RF/random_forest_v1.joblib      |   Bin [31m7186370[m -> [32m0[m bytes
+ .../logistic_regression_v1.joblib                  |   Bin [31m384224[m -> [32m0[m bytes
+ .../CSYE 6262 Project/trained_models/registry.json |   479 [31m-[m
+ .../trained_models/svm/svm_combined.joblib         |   Bin [31m3860752[m -> [32m0[m bytes
+ .../trained_models/svm/svm_large.joblib            |   Bin [31m3860934[m -> [32m0[m bytes
+ .../trained_models/svm/svm_medium.joblib           |   Bin [31m3860632[m -> [32m0[m bytes
+ .../trained_models/svm/svm_small.joblib            |   Bin [31m3460950[m -> [32m0[m bytes
+ .../trained_models/svm/svm_small_v2.joblib         |   Bin [31m2324340[m -> [32m0[m bytes
+ .../trained_models/svm/svm_small_v3.joblib         |   Bin [31m3765572[m -> [32m0[m bytes
+ .../trained_models/svm/svm_xlarge.joblib           |   Bin [31m3863659[m -> [32m0[m bytes
+ .../trained_models/svm/v4/svm_combined.joblib      |   Bin [31m4237771[m -> [32m0[m bytes
+ .../trained_models/svm/v4/svm_large.joblib         |   Bin [31m4237125[m -> [32m0[m bytes
+ .../trained_models/svm/v4/svm_medium.joblib        |   Bin [31m4235086[m -> [32m0[m bytes
+ .../trained_models/svm/v4/svm_small.joblib         |   Bin [31m3840042[m -> [32m0[m bytes
+ .../trained_models/svm/v4/svm_xlarge.joblib        |   Bin [31m4240219[m -> [32m0[m bytes
+ .../svm/v5/20261121_020753_733963/comparison.json  |    48 [31m-[m
+ .../v5/20261121_020753_733963/svm_combined.joblib  |   Bin [31m4236871[m -> [32m0[m bytes
+ .../CSYE 6262 Project/website/attributes.py        |    46 [31m-[m
+ .../CSYE 6262 Project/website/database.py          |   140 [31m-[m
+ .../CSYE 6262 Project/website/feedback.py          |   108 [31m-[m
+ .../CSYE 6262 Project/website/main.py              |   194 [31m-[m
+ .../CSYE 6262 Project/website/registry.py          |   193 [31m-[m
+ .../CSYE 6262 Project/website/static/charts.js     |   158 [31m-[m
+ .../CSYE 6262 Project/website/static/index.html    |   404 [31m-[m
+ .../CSYE 6262 Project/website/static/script.js     |   672 [31m-[m
+ .../CSYE 6262 Project/website/static/style.css     |   910 [31m-[m
+ .../website/static/vendor/D3-LICENSE.txt           |    27 [31m-[m
+ .../website/static/vendor/d3.v5.min.js             |     2 [31m-[m
+ 106 files changed, 75946 deletions(-)
