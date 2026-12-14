@@ -1,0 +1,97 @@
+Pokemon,Crew,Level,Attack,Speed,Damage,Won,Snack
+Pikachu,Zoro,12,61,43,56,0,Berry
+Squirtle,Zoro,39,88,27,107,1,Apple
+Bulbasaur,Luffy,49,95,80,119,1,Berry
+Charmander,Zoro,17,73,44,58,0,
+Eevee,Luffy,18,74,89,65,1,
+Snorlax,Luffy,14,31,99,27,0,Rice ball
+Gengar,Luffy,28,60,34,77,0,Berry
+Lucario,Zoro,16,83,67,70,1,
+Lapras,Zoro,20,41,35,50,0,Apple
+Vulpix,Luffy,33,48,34,76,1,Apple
+Psyduck,Nami,41,71,80,84,1,Berry
+Onix,Nami,32,41,36,58,0,Berry
+Dragonite,Luffy,44,79,81,109,1,Berry
+Meowth,Nami,16,40,41,34,0,Berry
+Jigglypuff,Nami,44,88,58,111,1,Berry
+Raichu,Zoro,12,36,51,39,0,
+Growlithe,Nami,26,100,77,92,1,Berry
+Pidgey,Zoro,21,93,47,78,1,Berry
+Abra,Luffy,24,63,53,69,0,
+Ditto,Luffy,34,53,32,78,0,Berry
+Mudkip,Zoro,11,28,94,37,0,Berry
+Torchic,Nami,47,69,58,96,1,
+Piplup,Luffy,19,56,25,50,0,Berry
+Chikorita,Luffy,46,78,50,105,1,Berry
+Pikachu,Nami,21,73,39,70,0,Rice ball
+Squirtle,Luffy,44,98,44,110,1,Berry
+Bulbasaur,Luffy,15,59,86,52,0,
+Charmander,Zoro,31,43,65,61,0,Rice ball
+Eevee,Nami,40,44,61,83,1,Apple
+Snorlax,Zoro,40,81,64,105,1,
+Gengar,Zoro,37,91,98,92,1,Rice ball
+Lucario,Zoro,48,28,38,67,0,Rice ball
+Lapras,Luffy,22,50,91,48,0,
+Vulpix,Nami,39,78,63,87,1,
+Psyduck,Nami,27,88,42,79,0,Apple
+Onix,Nami,33,37,74,67,0,Rice ball
+Dragonite,Nami,25,84,48,82,1,Rice ball
+Meowth,Nami,47,62,92,86,1,Rice ball
+Jigglypuff,Zoro,19,52,42,50,0,Rice ball
+Raichu,Nami,26,88,74,91,1,Berry
+Growlithe,Nami,42,71,42,87,1,Apple
+Pidgey,Luffy,16,44,98,53,0,
+Abra,Zoro,46,81,83,112,1,Berry
+Ditto,Luffy,10,87,86,57,0,Rice ball
+Mudkip,Luffy,38,36,94,71,1,Rice ball
+Torchic,Luffy,32,25,35,52,0,Berry
+Piplup,Nami,45,66,48,85,1,Rice ball
+Chikorita,Luffy,30,40,78,65,0,Berry
+Pikachu,Luffy,24,38,50,49,0,
+Squirtle,Luffy,12,39,37,38,0,Rice ball
+Bulbasaur,Zoro,26,60,75,63,0,Apple
+Charmander,Nami,41,98,77,112,1,
+Eevee,Zoro,33,100,51,105,1,
+Snorlax,Zoro,11,91,44,73,0,Rice ball
+Gengar,Luffy,17,34,81,34,0,Berry
+Lucario,Luffy,11,57,89,54,0,
+Lapras,Nami,10,55,65,47,0,Berry
+Vulpix,Luffy,18,26,91,30,0,
+Psyduck,Zoro,12,33,50,28,0,
+Onix,Nami,42,27,70,76,1,Apple
+Dragonite,Zoro,37,94,27,106,1,Berry
+Meowth,Nami,11,26,32,20,0,Apple
+Jigglypuff,Nami,44,63,28,93,1,Berry
+Raichu,Nami,17,75,63,64,1,Berry
+Growlithe,Nami,32,30,52,64,0,Apple
+Pidgey,Nami,33,97,82,98,1,Apple
+Abra,Nami,42,48,38,84,1,
+Ditto,Zoro,21,53,59,56,0,
+Mudkip,Zoro,16,65,66,58,0,
+Torchic,Nami,45,86,57,109,1,Berry
+Piplup,Zoro,11,26,46,29,0,Apple
+Chikorita,Zoro,49,65,44,105,1,
+Pikachu,Luffy,36,99,25,102,1,Apple
+Squirtle,Luffy,29,26,97,57,0,Apple
+Bulbasaur,Luffy,18,40,82,47,0,Rice ball
+Charmander,Zoro,11,36,59,34,0,
+Eevee,Nami,42,30,46,61,0,Rice ball
+Snorlax,Nami,43,71,33,96,1,Apple
+Gengar,Luffy,15,86,100,63,1,Rice ball
+Lucario,Nami,18,87,78,74,1,Berry
+Lapras,Nami,35,44,83,77,1,Apple
+Vulpix,Zoro,47,27,44,71,0,Apple
+Psyduck,Nami,15,94,81,65,1,Apple
+Onix,Zoro,43,45,55,76,1,
+Dragonite,Nami,31,54,55,71,0,Berry
+Meowth,Nami,28,65,39,79,1,Berry
+Jigglypuff,Luffy,34,30,28,59,0,Apple
+Raichu,Zoro,10,74,99,48,1,Apple
+Growlithe,Luffy,13,29,85,36,0,Rice ball
+Pidgey,Zoro,13,97,79,76,1,Rice ball
+Abra,Luffy,17,60,28,61,0,Apple
+Ditto,Nami,41,78,95,98,1,Berry
+Mudkip,Nami,37,64,55,85,1,
+Torchic,Nami,46,36,31,74,0,Apple
+Piplup,Zoro,22,80,83,70,1,Berry
+Chikorita,Zoro,32,46,28,71,0,Berry
