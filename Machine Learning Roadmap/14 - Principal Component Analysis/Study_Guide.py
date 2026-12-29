@@ -1,43 +1,96 @@
-# 14 - Principal Component Analysis
-# Can Nami draw a two-dimensional map of three stats?
-# Guess first, then run this file. These are made-up tournament stats.
+# # 14 - Principal Component Analysis
+#
+# **Goal:** Compress numeric features and explain retained variance.
+#
+# **Before starting:** Modules 02, 04 and 13: arrays, scatterplots, scaling and clustering.
+#
+# Run one example at a time. Predict its output, then type the practice code yourself. The check notes describe the expected result, not the solution. If you get stuck, read the explanation and modify the example before moving on.
 
-# Path finds the CSV from this script, even if you run it from another folder.
+# ## 1. Reduce dimensions
+#
+# PCA transforms correlated numeric features into new axes called principal components. The first component captures the greatest variance; each later component captures the most remaining variance along an orthogonal axis. Imagine two features that increase together: their sum can capture much of their shared pattern.
+
+import numpy as np
+
+first = np.array([1, 2, 3])
+second = np.array([2, 4, 6])
+print(first + second)
+
+# **Practice.** Explain why knowing first determines second in this toy example.
+#
+# **Check:** second is exactly twice first; the two columns are redundant.
+
+# Write your own code here.
+
+# ## Load the local dataset
+#
+# You saw CSV files in module 01. Here we use pandas to read them into a DataFrame (a table). The usual notebook location is inside the module folder. The first line records the relative path; the next line reads the table. In Colab, where the repository is not on disk, the same unchanged CSV is loaded from GitHub instead. You do not need to memorize the path-checking setup.
+
 from pathlib import Path
-# pandas reads the CSV into a table called a DataFrame. pd is its nickname.
 import pandas as pd
-# pyplot draws charts. Calling show opens the finished figure.
-import matplotlib.pyplot as plt
-# StandardScaler puts stats on a comparable scale by centering and dividing by their spread.
-from sklearn.preprocessing import StandardScaler
-# PCA finds new directions that capture as much variation as possible.
-from sklearn.decomposition import PCA
 
 data_file = Path(__file__).resolve().parents[1] / "Data" / "battles.csv"
+if not data_file.exists():
+    data_file = "https://raw.githubusercontent.com/MichaelMaier225/Python_Lab/main/Machine%20Learning%20Roadmap/Data/battles.csv"
+
 df = pd.read_csv(data_file)
+print(df.head(3))
 
-# 1. We are exploring all battles without giving the model any win labels.
+# ## 2. Standardize inputs
+#
+# PCA looks at variance. Standardizing makes columns comparable when their units and spreads differ. Here we explore the full data without a prediction target. In a prediction pipeline, fit both the scaler and PCA only on training data.
+
+from sklearn.preprocessing import StandardScaler
+
 X = df[["Level", "Attack", "Speed"]]
-scaler = StandardScaler()
-stats = scaler.fit_transform(X)
+stats = StandardScaler().fit_transform(X)
+print(stats.shape)
 
-# 2. Imagine turning a 3D cloud of dots until its shadow spreads out the most.
-# PC1 follows the widest spread. PC2 finds the widest direction perpendicular to it.
+# ## 3. Fit and interpret variance
+#
+# explained_variance_ratio_ gives the fraction of total variance captured by each component. cumsum() accumulates these fractions. components_ contains the component directions; these are combinations of the original standardized features.
+
+from sklearn.decomposition import PCA
+
 pca = PCA()
 pca.fit(stats)
-shares = pca.explained_variance_ratio_
-print("Fraction of spread per component", shares.round(3))
-print("Running total", shares.cumsum().round(3))
+print(pca.explained_variance_ratio_.round(3))
+print(pca.explained_variance_ratio_.cumsum().round(3))
+print(pca.components_[0].round(2))
 
-# 3. Keep two directions for a flat map. Each is a mix of the original stats.
-keep = 2
-points = pca.transform(stats)[:, :keep]
-print("PC1 weights for Level, Attack, Speed", pca.components_[0].round(2))
-print("Before and after", stats.shape, points.shape)
-plt.scatter(points[:, 0], points[:, 1], alpha=0.7)
+# **Practice.** Use the cumulative values to determine how many components retain at least 90% of variance.
+#
+# **Check:** Choose the smallest position whose cumulative value is at least 0.90.
+
+# Write your own code here.
+
+# ## 4. Transform and plot
+#
+# transform projects each row onto learned axes. n_components=2 keeps the first two. The output has the same row count but fewer columns; the axes are not the original features.
+
+import matplotlib.pyplot as plt
+
+pca2 = PCA(n_components=2)
+points = pca2.fit_transform(stats)
+print(points.shape)
+plt.scatter(points[:, 0], points[:, 1], alpha=0.6)
 plt.xlabel("PC1")
 plt.ylabel("PC2")
-plt.title(f"Nami's map keeps {shares[:keep].sum():.1%} of the variation")
+plt.title("PCA projection")
 plt.show()
 
-# Your turn! Read the running total. How many directions would you need to keep 90%?
+# **Practice.** Fit a one-component PCA and compare its shape and explained variance with two components.
+#
+# **Check:** One column instead of two; variance retained cannot increase.
+
+# Write your own code here.
+
+# ## Independent checkpoint
+#
+# Complete PCA.py. Report retained variance for one, two, and three components. Explain why a component is not necessarily a single original feature.
+#
+# Try without copying the worked examples. You are ready to move on when you can explain your code and recreate it without looking.
+
+# Write your checkpoint solution here.
+
+# Next: [ 15 - Neural Networks](../15%20-%20Neural%20Networks/Study_Guide.ipynb).
